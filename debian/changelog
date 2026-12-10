@@ -1,8 +1,9 @@
-camx-kodiak (1.0.63+resolute-1) UNRELEASED; urgency=medium
+camx-kodiak (1.0.63+resolute-1) resolute; urgency=medium
 
+  [ Qualcomm Camera Team ]
   * New upstream release (261206)
 
- -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Tue, 08 Dec 2026 11:17:08 +0530
+ -- GitHub Service Bot <githubservice@qti.qualcomm.com>  Thu, 10 Dec 2026 06:12:16 +0000
 
 camx-kodiak (1.0.62+resolute-1) resolute; urgency=medium
 
